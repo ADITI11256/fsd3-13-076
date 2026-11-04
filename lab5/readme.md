@@ -19,3 +19,9 @@ when js function return html directly  is called component
 2. it must return html 
 3. must be closed at the calling time 
 it cab be used anywhere anytime 
+## React component 
+- any web app is build by diffrent components
+- it is special type of js function that must be return single/ parent  html coontent/s
+- it must be called inside angle <> 
+- must be closed </>
+the first char must be capital letter  
